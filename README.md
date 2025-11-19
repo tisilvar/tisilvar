@@ -33,8 +33,8 @@ Sou estudante de Ciência da Computação e vejo na Análise de Dados o meu futu
   </p>
 
 ---
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=tisilvar&repo=meus-estudos-python&theme=transparent)](https://github.com/tisilvar/meus-estudos-python)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=tisilvar&repo=Estudos-SQL&theme=transparent)](https://github.com/tisilvar/Estudos-SQL)
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=tisilvar&repo=Python-Data-Logic&theme=transparent)](https://github.com/tisilvar/Python-Data-Logic)
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=tisilvar&repo=QL-Analytics-Portfolio&theme=transparent)](https://github.com/tisilvar/QL-Analytics-Portfolio)
 
 ---
 
