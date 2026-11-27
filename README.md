@@ -1,44 +1,43 @@
 ## Olá, meu nome é Tiago! 👋🏾
 
-<img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="Ilustração de um computador" width="400px" align="right">
-Sou estudante de Ciência da Computação e vejo na Análise de Dados o meu futuro profissional. Adoro mergulhar em conjuntos de dados para descobrir as histórias que eles contam e as soluções que escondem. Atualmente, foco meus estudos e projetos na aplicação prática de ferramentas como Python, SQL e Power BI.
+Estudante de **Ciência da Computação** (conclusão prevista em dezembro de 2027) e estagiário de **dados e automação** no Ministério das Relações Exteriores, em Brasília. Gosto de transformar dados em respostas e de automatizar tarefas repetitivas, usando Python, SQL, Power BI e, no dia a dia, ferramentas de IA para programar e revisar meu código.
+
+📍 Brasília - DF · 🎯 Em busca de estágio ou posição júnior em **dados, automação e TI**
 
 ---
 
 ### 🛠️ Habilidades & Ferramentas
 
-<p align="left">
-  
-  
-  <a href="https://www.python.org" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" width="40" height="40"/></a>
-  <a href="https://www.mysql.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40"/></a>
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-<p align="left">
-  
-  
-  <a href="https://code.visualstudio.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VS Code" width="40" height="40"/></a>
-  <a href="https://git-scm.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" width="40" height="40"/></a>
-  <a href="https://www.microsoft.com/pt-br/microsoft-365/excel" target="_blank"><img src="https://icons.veryicon.com/png/o/miscellaneous/logo-design-of-lingzhuyun/icon-file-type-excel.png" alt="Microsoft Excel" width="40" height="40"/></a>
-  <a href="https://powerbi.microsoft.com/pt-br/" target="_blank"><img src="https://cdn3d.iconscout.com/3d/premium/thumb/microsoft-power-bi-3d-icon-download-in-png-blend-fbx-gltf-file-formats--logo-analytics-data-visualization-office-pack-appliances-icons-8500319.png" alt="Power BI" width="40" height="40"/></a>
-</p>
+---
+
+### 🚀 Projetos
+
+| Projeto | O que mostra |
+| :--- | :--- |
+| [retail_one_project](https://github.com/tisilvar/retail_one_project) | Análise de vendas e sazonalidade de um varejo (dataset Online Retail II) com Python, Pandas, SQLite e Matplotlib. |
+| [QL-Analytics-Portfolio](https://github.com/tisilvar/QL-Analytics-Portfolio) | Portfólio de SQL organizado por nível: modelagem, JOINs, subqueries, views, procedures e triggers. |
+| [Python-Data-Logic](https://github.com/tisilvar/Python-Data-Logic) | Exercícios e estudos de lógica de programação em Python. |
+
+---
+
+### 🤖 Em andamento
+
+Venho aplicando automação e IA generativa em projetos próprios, como um robô de busca de vagas em Node.js agendado com GitHub Actions (repositório privado por conter dados pessoais).
 
 ---
 
 ### 📫 Como me encontrar
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/tiagocsrodrigues/" title="LinkedIn" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  </p>
-
----
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=tisilvar&repo=Python-Data-Logic&theme=transparent)](https://github.com/tisilvar/Python-Data-Logic)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=tisilvar&repo=QL-Analytics-Portfolio&theme=transparent)](https://github.com/tisilvar/QL-Analytics-Portfolio)
-
----
-
-### ⭐ Estatísticas do GitHub
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=tisilvar&show_icons=true&theme=transparent)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=tisilvar&layout=compact&theme=transparent)](https://github.com/tisilvar/github-readme-stats)
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tiagocsrodrigues/)
